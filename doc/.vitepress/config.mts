@@ -8,7 +8,7 @@ import llmstxt from 'vitepress-plugin-llms'
 
 const here = dirname(fileURLToPath(import.meta.url))
 const PRODUCTS: Record<string, { site: string, slug: string, repo: string, branch: string, srcPath: string, version: string, desc: string, nav: any[] }> = {
-  nprobe: { site: 'nProbe', slug: 'nprobe', repo: 'nProbe', branch: 'master', srcPath: 'doc/src', version: '10.9',
+  nprobe: { site: 'nProbe', slug: 'nprobe', repo: 'nProbe', branch: 'master', srcPath: 'doc', version: '10.9',
     desc: 'nProbe documentation: NetFlow, IPFIX and sFlow probe and collector, configuration, command line options, plugins and integrations.',
     nav: [{ text: "User's Guide", link: '/' }] },
 }

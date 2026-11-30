@@ -13,38 +13,39 @@ what they provide.
 
 **Features by Model**
 
-| Feature | Pro | Enterprise S | Enterprise M | Enterprise L |
-|---|---|---|---|---|
-| nDPI Traffic Inspection | ✓ | ✓ | ✓ | ✓ |
-| Flow Collection | ✓ | ✓ | ✓ | ✓ |
-| PF_RING Acceleration | ✓ | ✓ | ✓ | ✓ |
-| HTTP Plugin |  | ✓ | ✓ | ✓ |
-| DNS Plugin |  | ✓ | ✓ | ✓ |
-| DHCP Plugin |  |  | ✓ | ✓ |
-| Diameter Plugin |  |  | ✓ | ✓ |
-| Elastic/JSON/Kafka Plugin |  |  | ✓ | ✓ |
-| FTP Plugin |  |  | ✓ | ✓ |
-| IMAP/SMTP/POP Plugin |  |  | ✓ | ✓ |
-| NetFlow-Lite Plugin |  | ✓ | ✓ | ✓ |
-| SIP/RTP Plugin |  |  | ✓ | ✓ |
-| GTP V0/V1/V2 Plugins |  |  |  | ✓ |
-| Modbus/Profinet/S7 Plugin |  |  | ✓ | ✓ |
-| Radius Plugin |  |  | ✓ | ✓ |
-| SSDP Plugin |  | ✓ | ✓ | ✓ |
-| Elastic/Kafka Plugin |  | ✓ | ✓ | ✓ |
-| IPv4 Packet Deduplication | ✓ | ✓ | ✓ | ✓ |
-| Flow Collection Deduplication |  |  | ✓ | ✓ |
-| Agent Mode |  |  | ✓ | ✓ |
-| Native nTap Support |  |  | ✓ | ✓ |
-| Max Number of Monitored Hosts | Unlimited* | Unlimited* | Unlimited* | Unlimited* |
-| Max Number of Instances per Host/License | Unlimited* | Unlimited* | Unlimited* | Unlimited* |
-| Max Flow Collection Devices†† | 4 | 8 | 16 | 128 |
-| Max number of ZMQ exporters (–zmq) | 4 | 8 | 16 | 32 |
-| Max number of Rules/Pools in IPS Mode (–ips-mode) | 4 | 8 | 32 | 256 |
-| BGP/BMP Support |  |  | ✓ | ✓ |
+| Feature | Pro | Enterprise S | Enterprise M | Enterprise L | Enterprise XL |
+|---|---|---|---|---|---|
+| nDPI Traffic Inspection | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Flow Collection | ✓ | ✓ | ✓ | ✓ | ✓ |
+| PF_RING Acceleration | ✓ | ✓ | ✓ | ✓ | ✓ |
+| HTTP Plugin |  | ✓ | ✓ | ✓ | ✓ |
+| DNS Plugin |  | ✓ | ✓ | ✓ | ✓ |
+| DHCP Plugin |  |  | ✓ | ✓ | ✓ |
+| Diameter Plugin |  |  | ✓ | ✓ | ✓ |
+| Elastic/JSON/Kafka Plugin |  |  | ✓ | ✓ | ✓ |
+| FTP Plugin |  |  | ✓ | ✓ | ✓ |
+| IMAP/SMTP/POP Plugin |  |  | ✓ | ✓ | ✓ |
+| NetFlow-Lite Plugin |  | ✓ | ✓ | ✓ | ✓ |
+| SIP/RTP Plugin |  |  | ✓ | ✓ | ✓ |
+| GTP V0/V1/V2 Plugins |  |  |  | ✓ | ✓ |
+| Modbus/Profinet/S7 Plugin |  |  | ✓ | ✓ | ✓ |
+| Radius Plugin |  |  | ✓ | ✓ | ✓ |
+| SSDP Plugin |  | ✓ | ✓ | ✓ | ✓ |
+| Elastic/Kafka Plugin |  | ✓ | ✓ | ✓ | ✓ |
+| IPv4 Packet Deduplication | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Flow Collection Deduplication |  |  | ✓ | ✓ | ✓ |
+| Agent Mode |  |  | ✓ | ✓ | ✓ |
+| Native nTap Support |  |  | ✓ | ✓ | ✓ |
+| Max Number of Monitored Hosts | Unlimited* | Unlimited* | Unlimited* | Unlimited* | Unlimited* |
+| Max Number of Instances per Host (simultaneously, same machine) | 1 | 2 | 2 | 4 | 8 |
+| Max Flow Collection Devices†† | 4 | 8 | 16 | 128 | 512 |
+| Max number of ZMQ exporters (–zmq) | 4 | 8 | 16 | 32 | 64 |
+| BGP/BMP Support |  |  | ✓ | ✓ | ✓ |
 
 \* limited by available CPU/memory
 
-††This is the number of flow devices (e.g. a NetFlow router or sFlow switch) from which a single nProbe instance can collect flows from. Note that you can run multiple nProbe instances simultaneously on the same host with a single license.
+††This is the number of flow devices (e.g. a NetFlow router or sFlow switch) from which a single nProbe instance can collect flows from. Multiple nProbe instances can run simultaneously on the same host with a single license, up to the maximum number of instances shown in the table.
 
-†Enterprise L is offered with customised features and personalized maximums for flow collection devices and ZMQ exporters. If requested, it is also available Enterprise XL with capabilities limited by the available computing resources.
+†Enterprise XL is the same as Enterprise L, with 64 ZMQ exporters and up to 512 flow collection devices. Customised maximums are available on request.
+
+Found a problem or want to request a feature? [Report an issue on GitHub](https://github.com/ntop/nProbe/issues).

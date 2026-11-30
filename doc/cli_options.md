@@ -982,7 +982,6 @@ The following options can be used to specify the format:
 [NFv9 57981][IPFIX 35632.509][Len 8] %L7_PROTO_RISK                     Layer 7 protocol risk (bitmap)
 [NFv9 57982][IPFIX 35632.510][Len 64 varlen] %L7_PROTO_RISK_NAME                Layer 7 protocol risk (string)
 [NFv9 57999][IPFIX 35632.527][Len 2] %L7_RISK_SCORE                     Layer 7 flow Risk Score
-[NFv9 57994][IPFIX 35632.522][Len 2] %FLOW_VERDICT                      Flow verdict marker (0 = unknown, 1=pass, 2=drop...)
 [NFv9 57997][IPFIX 35632.525][Len 24 varlen] %SRC_HOST_LABEL                    Src host label
 [NFv9 57998][IPFIX 35632.526][Len 24 varlen] %DST_HOST_LABEL                    Dest host label
 [NFv9 58003][IPFIX 35632.531][Len 4] %SRC_TO_DST_IAT_MIN                Min (src->dst) Pkt Inter-Arrival Time (msec)
