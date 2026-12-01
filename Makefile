@@ -5,4 +5,4 @@ docs:
 	$(MAKE) -C doc/src dist
 
 docs-serve:
-	$(MAKE) -C doc/src serve
+	$(MAKE) -C doc/ serve
