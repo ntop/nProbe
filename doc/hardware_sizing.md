@@ -29,7 +29,7 @@ In flow collection nProbe performance changes according to the number of device 
 number of flows to be collected, it is advised to load-balance flows across multiple nProbe instances. This by
 partitioning probe devices across multiple nprobe instances. In flow collection flows are usually saved on disk or
 dumped on a database, thus adding disk speed into the equation. The expected performance figures - per core / per nProbe instance -
-range from 50 to 90k FPS when usinf the nProbe cache for merging flows. If you want to bypass the cache (-–collector-passthrough)
+range from 50 to 90k FPS when using the nProbe cache for merging flows. If you want to bypass the cache (-–collector-passthrough)
 you can expect to go over over 200k FPS. [Here](https://www.ntop.org/nprobe/introducing-nprobe-9-0-traffic-behaviour-analysis-and-high-speed-flow-collection-even-behind-a-firewall/) can find a detailed report about nProbe performance
 
 ## Plugins {#plugins}
@@ -42,7 +42,7 @@ Unless you decide to store data on disk (eg. using -P) no disk space is really n
 
 ## Operating System {#operating-system}
 
-Even though nprobe supports both Linux, MacOS and Windows, we advise to use Linux for best perfomance.
+Even though nprobe supports both Linux, MacOS and Windows, we advise to use Linux for best performance.
 
 ## Multiple nProbe per Host Deployment {#multiple-nprobe-per-host-deployment}
 
