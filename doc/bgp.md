@@ -12,9 +12,9 @@ BGP (Border Gateway Protocol) is the routing protocol that connects the global I
 
 BGP and BMP improve network visibility by transforming complex, hidden internet routing data into real-time, readable insights.While BGP generates the data that maps the internet, BMP acts as the window into that map, allowing network engineers to spot hidden routing errors, track external path changes, and prevent outages.
 
-Starting with Enterprise M, nProbe integrates a new toold called bgp_server that implements both BGP and BMP protocols. As nProbe is a visibity tool, we have decided not to implement advertisements into the BGP protocol implementation so that ther is no risk that using bgp_server will advertise routes.
+Starting with Enterprise M, nProbe integrates a new toold called bgp_server that implements both BGP and BMP protocols. As nProbe is a visibity tool, we have decided not to implement advertisements into the BGP protocol implementation so that there is no risk that using bgp_server will advertise routes.
 
-The bgp_server application is responsible for talking with one or more routers over BGP/BMP, receive the advertised routes and disribute them to applications such as nProbe that need to know more about traffic routing.
+The bgp_server application is responsible for talking with one or more routers over BGP/BMP, receive the advertised routes and distribute them to applications such as nProbe that need to know more about traffic routing.
 
 By establishing a peering session with actual network BGP routers, it maps traffic flows to their exact routing paths.
 
